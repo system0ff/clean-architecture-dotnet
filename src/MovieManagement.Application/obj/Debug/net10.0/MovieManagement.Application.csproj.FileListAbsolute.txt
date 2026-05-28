@@ -1,0 +1,15 @@
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\bin\Debug\net10.0\MovieManagement.Application.deps.json
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\bin\Debug\net10.0\MovieManagement.Application.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\bin\Debug\net10.0\MovieManagement.Application.pdb
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\bin\Debug\net10.0\MovieManagement.Domain.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\bin\Debug\net10.0\MovieManagement.Domain.pdb
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\obj\Debug\net10.0\MovieManagement.Application.csproj.AssemblyReference.cache
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\obj\Debug\net10.0\MovieManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\obj\Debug\net10.0\MovieManagement.Application.AssemblyInfoInputs.cache
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\obj\Debug\net10.0\MovieManagement.Application.AssemblyInfo.cs
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\obj\Debug\net10.0\MovieManagement.Application.csproj.CoreCompileInputs.cache
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\obj\Debug\net10.0\MovieMan.574E9C1D.Up2Date
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\obj\Debug\net10.0\MovieManagement.Application.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\obj\Debug\net10.0\refint\MovieManagement.Application.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\obj\Debug\net10.0\MovieManagement.Application.pdb
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Application\obj\Debug\net10.0\ref\MovieManagement.Application.dll

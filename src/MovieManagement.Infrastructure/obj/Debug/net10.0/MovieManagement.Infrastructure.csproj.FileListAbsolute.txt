@@ -1,0 +1,17 @@
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\bin\Debug\net10.0\MovieManagement.Infrastructure.deps.json
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\bin\Debug\net10.0\MovieManagement.Infrastructure.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\bin\Debug\net10.0\MovieManagement.Infrastructure.pdb
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\bin\Debug\net10.0\MovieManagement.Application.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\bin\Debug\net10.0\MovieManagement.Domain.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\bin\Debug\net10.0\MovieManagement.Application.pdb
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\bin\Debug\net10.0\MovieManagement.Domain.pdb
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\obj\Debug\net10.0\MovieManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\obj\Debug\net10.0\MovieManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\obj\Debug\net10.0\MovieManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\obj\Debug\net10.0\MovieManagement.Infrastructure.AssemblyInfo.cs
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\obj\Debug\net10.0\MovieManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\obj\Debug\net10.0\MovieMan.0F9A85D3.Up2Date
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\obj\Debug\net10.0\MovieManagement.Infrastructure.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\obj\Debug\net10.0\refint\MovieManagement.Infrastructure.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\obj\Debug\net10.0\MovieManagement.Infrastructure.pdb
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Infrastructure\obj\Debug\net10.0\ref\MovieManagement.Infrastructure.dll

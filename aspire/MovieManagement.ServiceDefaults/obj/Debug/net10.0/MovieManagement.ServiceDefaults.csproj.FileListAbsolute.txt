@@ -1,0 +1,12 @@
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\bin\Debug\net10.0\MovieManagement.ServiceDefaults.deps.json
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\bin\Debug\net10.0\MovieManagement.ServiceDefaults.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\bin\Debug\net10.0\MovieManagement.ServiceDefaults.pdb
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\obj\Debug\net10.0\MovieManagement.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\obj\Debug\net10.0\MovieManagement.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\obj\Debug\net10.0\MovieManagement.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\obj\Debug\net10.0\MovieManagement.ServiceDefaults.AssemblyInfo.cs
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\obj\Debug\net10.0\MovieManagement.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\obj\Debug\net10.0\MovieManagement.ServiceDefaults.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\obj\Debug\net10.0\refint\MovieManagement.ServiceDefaults.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\obj\Debug\net10.0\MovieManagement.ServiceDefaults.pdb
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\aspire\MovieManagement.ServiceDefaults\obj\Debug\net10.0\ref\MovieManagement.ServiceDefaults.dll

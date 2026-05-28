@@ -1,0 +1,11 @@
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Domain\bin\Debug\net10.0\MovieManagement.Domain.deps.json
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Domain\bin\Debug\net10.0\MovieManagement.Domain.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Domain\bin\Debug\net10.0\MovieManagement.Domain.pdb
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Domain\obj\Debug\net10.0\MovieManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Domain\obj\Debug\net10.0\MovieManagement.Domain.AssemblyInfoInputs.cache
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Domain\obj\Debug\net10.0\MovieManagement.Domain.AssemblyInfo.cs
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Domain\obj\Debug\net10.0\MovieManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Domain\obj\Debug\net10.0\MovieManagement.Domain.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Domain\obj\Debug\net10.0\refint\MovieManagement.Domain.dll
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Domain\obj\Debug\net10.0\MovieManagement.Domain.pdb
+C:\Sistemas\Local\MovieManagement\clean-architecture-dotnet\src\MovieManagement.Domain\obj\Debug\net10.0\ref\MovieManagement.Domain.dll
